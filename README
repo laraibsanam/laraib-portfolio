@@ -1,0 +1,79 @@
+# Laraib Sagheer | Personal Portfolio
+
+Welcome to my personal portfolio! This project showcases my skills, projects, and background as an aspiring developer.
+
+## 🚀 About the Project
+
+This is a personal portfolio website designed to introduce me, highlight my technical skills, and showcase my projects and experience.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Docker
+- Nginx
+
+## 📂 Project Structure
+
+```text
+laraib-portfolio/
+│
+├── index.html
+├── Dockerfile
+└── README.md
+```
+
+## 🐳 Run with Docker
+
+This portfolio is containerized using Docker and served through an Nginx web server.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/laraib-portfolio.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd laraib-portfolio
+```
+
+### 3. Build the Docker image
+
+```bash
+docker build -t laraib-portfolio .
+```
+
+### 4. Run the container
+
+```bash
+docker run -d -p 8081:80 --name my-portfolio laraib-portfolio
+```
+
+### 5. View the portfolio
+
+Open your browser and visit:
+
+```text
+http://localhost:8081
+```
+
+## ✨ Features
+
+- Personal introduction
+- Skills and technologies showcase
+- Projects section
+- Responsive portfolio design
+- Docker-based deployment using Nginx
+
+## 👩‍💻 Author
+
+**Laraib Sagheer**
+
+- GitHub: https://github.com/YOUR_USERNAME
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
